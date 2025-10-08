@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yet To-Do</title>
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+    <!-- custom style sheet -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+
+    <div class="block">
+      <h1>Yet To-Do</h1>
+      <form class="task-form" id="todoForm">
+        <input type="text" placeholder="Enter a Task..."  id="addInput" />
+        <button type="submit" id="addBtn"><i class="fa-solid fa-plus"></i></button>
+      </form>
+      <p class="message" id="message"></p>
+      <ul class="list-items" id="tasklist">
+           <h2 id="taskHeading">No Tasks</h2>
+      </ul>
+        <button class="delete invisible" id="deleteBtn">Delete all <i class="fa-solid fa-trash"></i></button>
+    </div>
+
+    <!-- js -->
+    <script src="./index.js"></script>
+  </body>
+</html>
