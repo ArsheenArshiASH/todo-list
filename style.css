@@ -8,7 +8,7 @@
 body {
 background: #DAE2F8;  /* fallback for old browsers */
 background: linear-gradient(to left, #D6A4A4, #DAE2F8); 
-font-family: "Bad Script", cursive;
+font-family: "Bad Script", sans-serif;
 font-weight: 500;
 display: flex;
 justify-content: center;
