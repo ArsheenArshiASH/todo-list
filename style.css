@@ -90,6 +90,7 @@ justify-content: space-between;
 align-items: center;
 flex-wrap: wrap;
 font-size: 1.1rem;
+animation: motion 450ms ease-in-out forwards;
 }
 .content{
 display: flex;
@@ -98,4 +99,15 @@ gap:0.3em
 }
 input[type="checkbox"]{
 accent-color: #D6A4A4;
+}
+
+@keyframes motion {
+  0%{
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
